@@ -3,7 +3,7 @@
 ## Project Information
 - **Project ID**: MASM-P10
 - **Project title**: Lookup Table Data Reconstruction Engine
-- **Team number**: Team 10
+- **Team number**: Team 5
 
 ## Team Members
 | Student name | Student ID | Main contribution |
